@@ -1,0 +1,22 @@
+{
+    "menu_title": "Mini Dev Toolkit",
+    "option_1": "Genera password",
+    "option_2": "Controlla porta",
+    "option_3": "Test API",
+    "option_4": "Esci",
+    "choice": "Scelta",
+    "invalid": "Scelta non valida",
+
+    "password_length": "Lunghezza password",
+    "password_result": "Password",
+
+    "host": "Host (es: localhost)",
+    "port": "Porta",
+    "port_open": "Porta APERTA",
+    "port_closed": "Porta CHIUSA",
+
+    "api_url": "Inserisci URL API",
+    "status": "Stato",
+    "response": "Risposta",
+    "error": "Errore"
+}
